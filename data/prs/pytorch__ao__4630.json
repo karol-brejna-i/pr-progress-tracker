@@ -40,7 +40,7 @@
       "type": "review"
     }
   ],
-  "history_runs": 270,
+  "history_runs": 271,
   "in_watchlist": true,
   "key": "pytorch/ao#4630",
   "last_error": null,
@@ -49,7 +49,7 @@
     "distinct_reviewers": 1,
     "hours_created_to_ready": 137.44,
     "hours_draft_total": 137.44,
-    "open_hours": 3119.5,
+    "open_hours": 3125.56,
     "ready_hours_internal_to_external_approval": null,
     "ready_hours_to_external_approval": null,
     "ready_hours_to_external_review": null,
@@ -88,7 +88,7 @@
     "additions": 15,
     "changed_files": 2,
     "deletions": 7,
-    "fetched_at": "2026-12-05T17:55:34Z",
+    "fetched_at": "2026-12-05T23:59:21Z",
     "is_draft": false,
     "state": "OPEN"
   },
