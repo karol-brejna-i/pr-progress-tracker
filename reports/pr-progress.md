@@ -1,19 +1,19 @@
 # PR progress
 
-Generated 2026-12-18T05:12:36Z · 12 tracked PRs · 10 open (2 draft) · 1 merged · 1 closed
+Generated 2026-12-18T12:35:36Z · 12 tracked PRs · 10 open (2 draft) · 1 merged · 1 closed
 
 ## Problems
 
-- [pytorch/ao#4843](https://github.com/pytorch/ao/pull/4843): 2026-12-18T05:12:34.660860+00:00: GitHub API returned HTTP 401: {   "message": "Bad credentials",   "documentation_url": "https://docs.github.com/rest",   "status": "401" }
-- [pytorch/ao#4660](https://github.com/pytorch/ao/pull/4660): 2026-12-18T05:12:34.660860+00:00: GitHub API returned HTTP 401: {   "message": "Bad credentials",   "documentation_url": "https://docs.github.com/rest",   "status": "401" }
-- [pytorch/ao#4637](https://github.com/pytorch/ao/pull/4637): 2026-12-18T05:12:34.660860+00:00: GitHub API returned HTTP 401: {   "message": "Bad credentials",   "documentation_url": "https://docs.github.com/rest",   "status": "401" }
-- [pytorch/ao#4636](https://github.com/pytorch/ao/pull/4636): 2026-12-18T05:12:34.660860+00:00: GitHub API returned HTTP 401: {   "message": "Bad credentials",   "documentation_url": "https://docs.github.com/rest",   "status": "401" }
-- [pytorch/ao#4630](https://github.com/pytorch/ao/pull/4630): 2026-12-18T05:12:34.660860+00:00: GitHub API returned HTTP 401: {   "message": "Bad credentials",   "documentation_url": "https://docs.github.com/rest",   "status": "401" }
-- [pytorch/ao#4629](https://github.com/pytorch/ao/pull/4629): 2026-12-18T05:12:34.660860+00:00: GitHub API returned HTTP 401: {   "message": "Bad credentials",   "documentation_url": "https://docs.github.com/rest",   "status": "401" }
-- [pytorch/ao#4628](https://github.com/pytorch/ao/pull/4628): 2026-12-18T05:12:34.660860+00:00: GitHub API returned HTTP 401: {   "message": "Bad credentials",   "documentation_url": "https://docs.github.com/rest",   "status": "401" }
-- [pytorch/ao#4576](https://github.com/pytorch/ao/pull/4576): 2026-12-18T05:12:34.660860+00:00: GitHub API returned HTTP 401: {   "message": "Bad credentials",   "documentation_url": "https://docs.github.com/rest",   "status": "401" }
-- [pytorch/ao#4560](https://github.com/pytorch/ao/pull/4560): 2026-12-18T05:12:34.660860+00:00: GitHub API returned HTTP 401: {   "message": "Bad credentials",   "documentation_url": "https://docs.github.com/rest",   "status": "401" }
-- [pytorch/ao#4477](https://github.com/pytorch/ao/pull/4477): 2026-12-18T05:12:34.660860+00:00: GitHub API returned HTTP 401: {   "message": "Bad credentials",   "documentation_url": "https://docs.github.com/rest",   "status": "401" }
+- [pytorch/ao#4843](https://github.com/pytorch/ao/pull/4843): 2026-12-18T12:35:35.213981+00:00: GitHub API returned HTTP 401: {   "message": "Bad credentials",   "documentation_url": "https://docs.github.com/rest",   "status": "401" }
+- [pytorch/ao#4660](https://github.com/pytorch/ao/pull/4660): 2026-12-18T12:35:35.213981+00:00: GitHub API returned HTTP 401: {   "message": "Bad credentials",   "documentation_url": "https://docs.github.com/rest",   "status": "401" }
+- [pytorch/ao#4637](https://github.com/pytorch/ao/pull/4637): 2026-12-18T12:35:35.213981+00:00: GitHub API returned HTTP 401: {   "message": "Bad credentials",   "documentation_url": "https://docs.github.com/rest",   "status": "401" }
+- [pytorch/ao#4636](https://github.com/pytorch/ao/pull/4636): 2026-12-18T12:35:35.213981+00:00: GitHub API returned HTTP 401: {   "message": "Bad credentials",   "documentation_url": "https://docs.github.com/rest",   "status": "401" }
+- [pytorch/ao#4630](https://github.com/pytorch/ao/pull/4630): 2026-12-18T12:35:35.213981+00:00: GitHub API returned HTTP 401: {   "message": "Bad credentials",   "documentation_url": "https://docs.github.com/rest",   "status": "401" }
+- [pytorch/ao#4629](https://github.com/pytorch/ao/pull/4629): 2026-12-18T12:35:35.213981+00:00: GitHub API returned HTTP 401: {   "message": "Bad credentials",   "documentation_url": "https://docs.github.com/rest",   "status": "401" }
+- [pytorch/ao#4628](https://github.com/pytorch/ao/pull/4628): 2026-12-18T12:35:35.213981+00:00: GitHub API returned HTTP 401: {   "message": "Bad credentials",   "documentation_url": "https://docs.github.com/rest",   "status": "401" }
+- [pytorch/ao#4576](https://github.com/pytorch/ao/pull/4576): 2026-12-18T12:35:35.213981+00:00: GitHub API returned HTTP 401: {   "message": "Bad credentials",   "documentation_url": "https://docs.github.com/rest",   "status": "401" }
+- [pytorch/ao#4560](https://github.com/pytorch/ao/pull/4560): 2026-12-18T12:35:35.213981+00:00: GitHub API returned HTTP 401: {   "message": "Bad credentials",   "documentation_url": "https://docs.github.com/rest",   "status": "401" }
+- [pytorch/ao#4477](https://github.com/pytorch/ao/pull/4477): 2026-12-18T12:35:35.213981+00:00: GitHub API returned HTTP 401: {   "message": "Bad credentials",   "documentation_url": "https://docs.github.com/rest",   "status": "401" }
 
 ## Aggregates
 
@@ -51,17 +51,17 @@ external repo maintainers. This is how often that order actually held.
 | PR | Author | State | Draft | → Ready | → 1st review | → Internal ✅ | → External ✅ | Handoff | Other ✅ | → Merge | CR | Rounds | Reviewers |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | [pytorch/ao#4844](https://github.com/pytorch/ao/pull/4844) | xiaowangintel | MERGED | 0m | 0m | 43m | 43m | 11d 23h | 11d 22h | — | 11d 23h | 0 | 3 | 2 |
-| [pytorch/ao#4843](https://github.com/pytorch/ao/pull/4843) | xiaowangintel | OPEN (draft) | ⏳ 109d 22h | 0m | ⏳ 8.0h | ⏳ 8.0h | ⏳ 8.0h | — | — | ⏳ 112d 2h | 0 | 0 | 0 |
+| [pytorch/ao#4843](https://github.com/pytorch/ao/pull/4843) | xiaowangintel | OPEN (draft) | ⏳ 109d 22h | 0m | ⏳ 8.0h | ⏳ 8.0h | ⏳ 8.0h | — | — | ⏳ 112d 10h | 0 | 0 | 0 |
 | [pytorch/ao#4731](https://github.com/pytorch/ao/pull/4731) | eryk-roch | CLOSED (draft) | ⏳ 36d 11h | 0m | — | — | — | — | — | — | 0 | 0 | 0 |
-| [pytorch/ao#4660](https://github.com/pytorch/ao/pull/4660) | karol-brejna-i | OPEN | 17.5h | 17.5h | 3d 21h | ⏳ 139d 19h | ⏳ 139d 19h | — | — | ⏳ 140d 12h | 0 | 0 | 1 |
-| [pytorch/ao#4637](https://github.com/pytorch/ao/pull/4637) | karol-brejna-i | OPEN | 11.4h | 0m | 5d 12h | ⏳ 141d 10h | ⏳ 141d 10h | — | — | ⏳ 141d 22h | 0 | 0 | 1 |
-| [pytorch/ao#4636](https://github.com/pytorch/ao/pull/4636) | karol-brejna-i | OPEN | 10.8h | 0m | 5d 13h | ⏳ 141d 11h | ⏳ 141d 11h | — | — | ⏳ 141d 22h | 0 | 0 | 1 |
-| [pytorch/ao#4630](https://github.com/pytorch/ao/pull/4630) | karol-brejna-i | OPEN | 5d 17h | 5d 17h | 19.0h | ⏳ 136d 17h | ⏳ 136d 17h | — | — | ⏳ 142d 11h | 0 | 0 | 1 |
-| [pytorch/ao#4629](https://github.com/pytorch/ao/pull/4629) | karol-brejna-i | OPEN | 5d 18h | 5d 18h | 19.0h | 37d 22h | ⏳ 136d 17h | ⏳ 98d 19h | — | ⏳ 142d 12h | 0 | 2 | 3 |
-| [pytorch/ao#4628](https://github.com/pytorch/ao/pull/4628) | karol-brejna-i | OPEN | 5d 18h | 5d 18h | 18.9h | ⏳ 136d 17h | ⏳ 136d 17h | — | — | ⏳ 142d 12h | 0 | 0 | 1 |
-| [pytorch/ao#4576](https://github.com/pytorch/ao/pull/4576) | karol-brejna-i | OPEN | 13.0h | 13.0h | ⏳ 154d 9h | ⏳ 154d 9h | ⏳ 154d 9h | — | — | ⏳ 154d 22h | 0 | 0 | 0 |
-| [pytorch/ao#4560](https://github.com/pytorch/ao/pull/4560) | draghan | OPEN | 92d 16h | 92d 16h | 0m | 0m | ⏳ 70d 21h | ⏳ 70d 21h | — | ⏳ 163d 14h | 0 | 1 | 2 |
-| [pytorch/ao#4477](https://github.com/pytorch/ao/pull/4477) | xiaowangintel | OPEN | 77d 5h | 0m | 12d 21h | 13d 13h | ⏳ 111d 18h | ⏳ 98d 5h | — | ⏳ 188d 23h | 0 | 1 | 2 |
+| [pytorch/ao#4660](https://github.com/pytorch/ao/pull/4660) | karol-brejna-i | OPEN | 17.5h | 17.5h | 3d 21h | ⏳ 140d 2h | ⏳ 140d 2h | — | — | ⏳ 140d 20h | 0 | 0 | 1 |
+| [pytorch/ao#4637](https://github.com/pytorch/ao/pull/4637) | karol-brejna-i | OPEN | 11.4h | 0m | 5d 12h | ⏳ 141d 18h | ⏳ 141d 18h | — | — | ⏳ 142d 5h | 0 | 0 | 1 |
+| [pytorch/ao#4636](https://github.com/pytorch/ao/pull/4636) | karol-brejna-i | OPEN | 10.8h | 0m | 5d 13h | ⏳ 141d 18h | ⏳ 141d 18h | — | — | ⏳ 142d 5h | 0 | 0 | 1 |
+| [pytorch/ao#4630](https://github.com/pytorch/ao/pull/4630) | karol-brejna-i | OPEN | 5d 17h | 5d 17h | 19.0h | ⏳ 137d 1h | ⏳ 137d 1h | — | — | ⏳ 142d 18h | 0 | 0 | 1 |
+| [pytorch/ao#4629](https://github.com/pytorch/ao/pull/4629) | karol-brejna-i | OPEN | 5d 18h | 5d 18h | 19.0h | 37d 22h | ⏳ 137d 1h | ⏳ 99d 2h | — | ⏳ 142d 19h | 0 | 2 | 3 |
+| [pytorch/ao#4628](https://github.com/pytorch/ao/pull/4628) | karol-brejna-i | OPEN | 5d 18h | 5d 18h | 18.9h | ⏳ 137d 1h | ⏳ 137d 1h | — | — | ⏳ 142d 19h | 0 | 0 | 1 |
+| [pytorch/ao#4576](https://github.com/pytorch/ao/pull/4576) | karol-brejna-i | OPEN | 13.0h | 13.0h | ⏳ 154d 17h | ⏳ 154d 17h | ⏳ 154d 17h | — | — | ⏳ 155d 6h | 0 | 0 | 0 |
+| [pytorch/ao#4560](https://github.com/pytorch/ao/pull/4560) | draghan | OPEN | 92d 16h | 92d 16h | 0m | 0m | ⏳ 71d 5h | ⏳ 71d 5h | — | ⏳ 163d 21h | 0 | 1 | 2 |
+| [pytorch/ao#4477](https://github.com/pytorch/ao/pull/4477) | xiaowangintel | OPEN | 77d 5h | 0m | 12d 21h | 13d 13h | ⏳ 112d 1h | ⏳ 98d 12h | — | ⏳ 189d 6h | 0 | 1 | 2 |
 
 `—` = milestone not reached · `⏳` = still in flight · durations are ready hours (draft time excluded) except `→ Merge`, which is wall clock.
 
@@ -71,10 +71,10 @@ external repo maintainers. This is how often that order actually held.
 
 ### Ready > 48h with no review
 
-- [pytorch/ao#4576](https://github.com/pytorch/ao/pull/4576) — ready 154d 9h, no review yet
+- [pytorch/ao#4576](https://github.com/pytorch/ao/pull/4576) — ready 154d 17h, no review yet
 
 ### Internally approved > 48h, waiting on a maintainer
 
-- [pytorch/ao#4629](https://github.com/pytorch/ao/pull/4629) — internally approved 98d 19h ago, no maintainer approval
-- [pytorch/ao#4560](https://github.com/pytorch/ao/pull/4560) — internally approved 70d 21h ago, no maintainer approval
-- [pytorch/ao#4477](https://github.com/pytorch/ao/pull/4477) — internally approved 98d 5h ago, no maintainer approval
+- [pytorch/ao#4629](https://github.com/pytorch/ao/pull/4629) — internally approved 99d 2h ago, no maintainer approval
+- [pytorch/ao#4560](https://github.com/pytorch/ao/pull/4560) — internally approved 71d 5h ago, no maintainer approval
+- [pytorch/ao#4477](https://github.com/pytorch/ao/pull/4477) — internally approved 98d 12h ago, no maintainer approval
